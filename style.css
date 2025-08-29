@@ -1,0 +1,86 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #121212;
+}
+
+header {
+    background-color: #191414;
+}
+
+.logo {
+    display: flex;
+    margin: 0 85px;
+
+}
+
+.logo img {
+    height: 48px;
+    width: 78px;
+    margin-top: 21px;
+}
+
+li {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: whitesmoke;
+    list-style: none;
+    padding: 0 20px;
+}
+
+li {
+    position: relative;
+    left: 50vw;
+}
+
+.btn {
+    color: black;
+    margin: 0 91vw;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    bottom: 45px;
+    border-radius: 14px;
+    height: 26px;
+    width: 55px;
+    cursor: pointer;
+}
+
+.side-bar {
+    background-color: #000000;
+    color: #b3b3b3;
+    width: 240px;
+    padding: 20px;
+    height: 100vh;
+    position: fixed;
+    bottom: 0vh;
+}
+
+img{
+   height: 7vh;
+   width: 10vw;
+   margin-top: 37px;
+}
+.side-bar ul li a {
+  color: white;
+  padding: 13px;
+  list-style: none;
+  
+  position: relative;
+  top: 22px;
+  right: 53vw;
+  font-size: 16px;
+  text-decoration: none;
+
+}  
+.fa-solid fa-book{
+    margin-left: 4px;
+}
+.main-section {
+    margin-left: 307px ;
+    height: 90vh;
+}
