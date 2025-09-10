@@ -5,10 +5,11 @@
 
 body {
     background-color: #121212;
+    height: 100%;
 }
 
 header {
-    background-color: #191414;
+    background-color:#1DB954;
 }
 
 .logo {
@@ -36,6 +37,11 @@ li {
     position: relative;
     left: 50vw;
 }
+nav ul li{
+    padding-top: 38px;
+    font-size: 17px;
+}
+
 
 .btn {
     color: black;
@@ -43,7 +49,7 @@ li {
     align-items: center;
     justify-content: center;
     position: relative;
-    bottom: 45px;
+    bottom: 27px;
     border-radius: 14px;
     height: 26px;
     width: 55px;
@@ -82,5 +88,112 @@ img{
 }
 .main-section {
     margin-left: 307px ;
-    height: 90vh;
+    max-height: 100%;
+}
+h{
+  color: white;
+  font-size: 26px;
+  
+  margin: 32px;
+}
+.spotify-content h1{
+    color: #FFFFFF;
+    margin-top: 15px;
+    font-size: 15px;
+}
+
+ 
+.play-btn i{
+  position: absolute;
+  background:  #1DB954;
+  border-radius: 50%;
+  padding: 8px;
+  right: 66vw;
+  top: 37vh;
+  transform: 0.3s ease all;
+  
+}
+.play-btn:hover{
+    background-color:  #1ed760;
+   
+}
+
+.card{
+  display: flex;
+  gap: 64px;
+  overflow: hidden;
+}
+.card .item{
+  
+  margin: 17px;
+  padding: 13px;
+  cursor: pointer;
+  width: 175px;
+  background-color: #272626;
+}
+.card .item img{
+  border-radius: 22px;
+  height: 18vh;
+  padding: 7px;
+  width: 11vw;
+}
+.item p1 {
+    color: #B3B3B3;
+    font-size: 13px;
+    text-decoration: underline;
+}
+.card .item img:hover{
+    background-color: #666565;
+}
+.footer-section {
+  background-color: #121212; /* dark background */
+  padding: 40px;
+  color: #b3b3b3;
+  font-family: Arial, sans-serif;
+}
+
+.footer {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.footer-links {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer-column {
+  min-width: 150px;
+  margin: 10px;
+}
+
+.footer-column h4 {
+  color: #fff;
+  font-size: 14px;
+  margin-bottom: 15px;
+  text-transform: uppercase;
+}
+
+.col-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.col-links li {
+  margin-bottom: 14px;
+  margin-right: 34px;
+  position: relative;
+  left: -25px;
+}
+
+.col-links a {
+  color: #b3b3b3;
+  text-decoration: none;
+  font-size: 13px;
+}
+
+.col-links a:hover {
+  color: #1db954; /* Spotify green */
 }
